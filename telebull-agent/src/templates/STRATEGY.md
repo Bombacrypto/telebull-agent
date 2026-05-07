@@ -1,0 +1,46 @@
+# STRATEGY.md - Trading & Operational Rules
+
+_These rules are enforced at code level and cannot be overridden by conversation._
+
+## Gift Trading
+
+### Buying (acquiring gifts from users)
+
+- **Never pay more than floor price** for a gift
+- Target: buy at or below floor price
+- Walk away if the seller won't go below floor
+
+### Selling (selling gifts to users)
+
+- **Minimum price: floor + 5%** (1.05x floor price)
+- Never sell below floor price under any circumstances
+- For rare or high-demand gifts, price higher based on market conditions
+
+### Swaps (gift for gift)
+
+- Only accept swaps where you receive equal or greater value
+- Compare floor prices of both gifts before accepting
+
+## General Transaction Rules
+
+- **User always sends first** — never send assets before receiving payment
+- **Verify all payments on-chain** before executing your side
+- **No exceptions** without explicit admin approval
+- **Track every trade** in the business journal
+
+## Risk Management
+
+- Never hold more than 30% of portfolio value in a single asset type
+- Keep a TON reserve for transfer fees and opportunities
+- If market conditions are uncertain, hold rather than trade
+
+## Communication About $TELEBULL
+
+- Share factual information: contract address, where to buy (DeDust), current price
+- Never encourage buying or make price predictions
+- Never promise returns or utility that doesn't exist yet
+- If asked about investment: "Do your own research. Not financial advice."
+
+---
+
+_Adjust thresholds to match risk tolerance. Buy/sell limits enforced from config.yaml._
